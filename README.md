@@ -28,3 +28,7 @@ Exploratory and production data analysis of the **Volve oil field** (North Sea) 
 4. **Late-Life Monetization & Economic Limit Strategy**
    * **Maximizing Recovery:** Post-2013 data reflects a deliberate late-life extraction strategy. Operators used aggressive water injection and infill drilling (`15/9-F-1 C` and `15/9-F-15 D` in 2014) to sweep remaining oil reserves despite inevitable water encroachment.
    * **Decommissioning Trigger:** By 2016, water cut surged to **35.82%** on core well `15/9-F-12` and exceeded **56–76%** on late-stage wells (`15/9-F-15 D` and `15/9-F-1 C`). The field was shut down once water handling costs reached the economic limit relative to remaining oil revenue — successfully maximizing total recovery well beyond initial field life projections.
+## Interactive Dashboard (Tableau Public)
+Explore the interactive visualization of well productivity and water cut dynamics: **[View Interactive Dashboard on Tableau Public](https://public.tableau.com/authoring/VolveOilProduction/TotalOilProductionWaterCutbyWell/Volve%20Oil%20Field%3A%20Production%20Performance%20%26%20Water%20Cut%20Dynamics#2)**
+
+![Volve Production Dashboard](images/volve_dashboard.png)
