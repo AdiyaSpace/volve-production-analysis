@@ -8,10 +8,11 @@ Exploratory and production data analysis of the **Volve oil field** (North Sea) 
 * **Dataset:** Equinor Volve Field Open Dataset (`Daily Production Data`)
 
 ## Project Structure & Progress
-* `scripts/01_exploratory_analysis.sql` — Initial data exploration, timeframe validation, and wellbore classification.
-* *(Upcoming)* `scripts/02_production_performance.sql` — Cumulative oil, gas, and water production analysis by well.
+* `scripts/01_exploratory_analysis.sql` — Initial data exploration, timeframe validation, and wellbore lifecycle classification.
+* `scripts/02_production_performance.sql` — Cumulative oil, gas, and water production by well, water cut calculation, and water injection analysis.
+* *(Upcoming)* `scripts/03_time_series_dynamics.sql` — Yearly and monthly production trends and field decline curve analysis.
 
 ## Key Findings (In Progress)
-* **Dataset Scale:** 15,634 daily operational records across **7 unique wellbores**.
-* **Wellbore Lifecycle Insights:** Querying distinct combinations of wellbore attributes returned 10 records for 7 wells, indicating that certain wells transitioned between operational modes (e.g., from production to water injection) during the field's lifecycle.
-* **Data Quality Note:** Dates are stored in a non-ISO string format (`DATEPRD`), requiring string parsing before accurate chronological aggregation.
+* **Dataset Scale & Wellbore Lifecycle:** 15,634 daily records across **7 unique wellbores**. Two wells (`15/9-F-1 C` and `15/9-F-5`) transitioned between operational modes (production and water injection) during the field's lifecycle.
+* **Data Cleaning:** Resolved string-formatted numeric fields containing non-breaking spaces (`U+00A0` / `CHAR(160)`) prior to aggregation.
+* **Production & Injection Performance:** Top oil producer is `[Well Name]` (`[Oil Volume]` Sm³), while `[Well Name]` recorded the highest water cut (`[Water Cut]%`). Water injection was carried out by `[Number]` wells, led by `[Well Name]`.
