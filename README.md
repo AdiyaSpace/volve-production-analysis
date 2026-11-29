@@ -31,4 +31,4 @@ Exploratory and production data analysis of the **Volve oil field** (North Sea) 
 ## Interactive Dashboard (Tableau Public)
 Explore the interactive visualization of well productivity and water cut dynamics: **[View Interactive Dashboard on Tableau Public](https://public.tableau.com/authoring/VolveOilProduction/TotalOilProductionWaterCutbyWell/Volve%20Oil%20Field%3A%20Production%20Performance%20%26%20Water%20Cut%20Dynamics#2)**
 
-![Volve Production Dashboard](images/volve_dashboard.png)
+![Volve Production Dashboard](images/volve_dashboard.png) 
