@@ -14,3 +14,15 @@ SELECT DISTINCT
     WELL_TYPE
 FROM daily_production
 ORDER BY WELL_BORE_CODE
+
+-- 3. Identify wells that changed operational status (FLOW_KIND or WELL_TYPE) over their lifecycle
+SELECT 
+    WELL_BORE_CODE,
+    NPD_WELL_BORE_NAME,
+    COUNT(*) AS status_combinations
+FROM (
+    SELECT DISTINCT WELL_BORE_CODE, NPD_WELL_BORE_NAME, FLOW_KIND, WELL_TYPE
+    FROM daily_production
+)
+GROUP BY WELL_BORE_CODE, NPD_WELL_BORE_NAME
+HAVING COUNT(*) > 1;
