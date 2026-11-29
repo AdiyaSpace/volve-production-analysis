@@ -15,4 +15,4 @@ Exploratory and production data analysis of the **Volve oil field** (North Sea) 
 ## Key Findings (In Progress)
 * **Dataset Scale & Wellbore Lifecycle:** 15,634 daily records across **7 unique wellbores**. Two wells (`15/9-F-1 C` and `15/9-F-5`) transitioned between operational modes (production and water injection) during the field's lifecycle.
 * **Data Cleaning:** Resolved string-formatted numeric fields containing non-breaking spaces (`U+00A0` / `CHAR(160)`) prior to aggregation.
-* **Production & Injection Performance:** Top oil producer is `[Well Name]` (`[Oil Volume]` Sm³), while `[Well Name]` recorded the highest water cut (`[Water Cut]%`). Water injection was carried out by `[Number]` wells, led by `[Well Name]`.
+* **Production & Injection Performance:** Top oil producers are `15/9-F-12` (4,579,620 Sm³) and `15/9-F-14` (3,942,270 Sm³), together accounting for over 85% of total field oil output with minimal water cut (<5%), whereas `15/9-F-1 C` recorded the highest water cut (`49.5%`).
